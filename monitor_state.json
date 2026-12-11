@@ -1,7 +1,7 @@
 {
-  "hash": "b04a2dabab29571a3deb2fd0e77f6164",
-  "timestamp": "2026-11-19T23:53:00.949Z",
-  "rowCount": 176,
+  "hash": "09547d8049282b5f05fb587f0881b20a",
+  "timestamp": "2026-12-11T16:26:31.368Z",
+  "rowCount": 177,
   "registry": [
     {
       "id": null,
@@ -29,7 +29,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 7,
-      "newBusiness30d": 2797
+      "newBusiness30d": 1250
     },
     {
       "id": 6155,
@@ -39,7 +39,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 31,
-      "newBusiness30d": 1
+      "newBusiness30d": 10
     },
     {
       "id": 5245,
@@ -49,7 +49,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 33,
-      "newBusiness30d": 10055
+      "newBusiness30d": 11501
     },
     {
       "id": 6607,
@@ -59,7 +59,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 34,
-      "newBusiness30d": 6403
+      "newBusiness30d": 7216
     },
     {
       "id": 61,
@@ -81,7 +81,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 11,
-      "newBusiness30d": 2890
+      "newBusiness30d": 393
     },
     {
       "id": 6881,
@@ -90,8 +90,8 @@
       "status": "live",
       "admitted": true,
       "curated": true,
-      "activeStates": 4,
-      "newBusiness30d": 2669,
+      "activeStates": 1,
+      "newBusiness30d": 2338,
       "note": "Florida-only admitted program. Launched 2026-09-14."
     }
   ],
@@ -532,9 +532,9 @@
       "company_id": 6881,
       "company_name": "Accredited Surety and Casualty Company, Inc.",
       "state_code": "IL",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 1,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 5245,
@@ -1033,6 +1033,14 @@
       "lottery_al": 100
     },
     {
+      "company_id": 6881,
+      "company_name": "Accredited Surety and Casualty Company, Inc.",
+      "state_code": "NM",
+      "active": 0,
+      "dsg_allowed": 0,
+      "lottery_al": null
+    },
+    {
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "NV",
@@ -1044,9 +1052,9 @@
       "company_id": 6881,
       "company_name": "Accredited Surety and Casualty Company, Inc.",
       "state_code": "NV",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 5245,
@@ -1436,9 +1444,9 @@
       "company_id": 6881,
       "company_name": "Accredited Surety and Casualty Company, Inc.",
       "state_code": "WI",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 1,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 5245,

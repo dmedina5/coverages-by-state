@@ -1,13 +1,65 @@
 {
-  "detectedAt": "2026-11-19T23:53:00.951Z",
+  "detectedAt": "2026-12-11T16:26:31.370Z",
   "changes": [
     {
-      "type": "DSG",
+      "type": "ACTIVE",
+      "state": "IL",
+      "carrier": "Accredited 2025 Admitted",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "IL - Accredited 2025 Admitted: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IL",
+      "carrier": "Accredited 2025 Admitted",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "IL - Accredited 2025 Admitted: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "NEW",
+      "state": "NM",
+      "carrier": "Accredited 2025 Admitted",
+      "message": "New entry: NM - Accredited 2025 Admitted"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "NV",
+      "carrier": "Accredited 2025 Admitted",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "NV - Accredited 2025 Admitted: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NV",
+      "carrier": "Accredited 2025 Admitted",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "NV - Accredited 2025 Admitted: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
       "state": "WI",
       "carrier": "Accredited 2025 Admitted",
-      "oldValue": 0,
-      "newValue": 1,
-      "message": "WI - Accredited 2025 Admitted: DSG not allowed → allowed"
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "WI - Accredited 2025 Admitted: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "WI",
+      "carrier": "Accredited 2025 Admitted",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "WI - Accredited 2025 Admitted: lottery 100% → n/a (not enabled)"
     }
   ],
   "registry": [
@@ -37,7 +89,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 7,
-      "newBusiness30d": 2797
+      "newBusiness30d": 1250
     },
     {
       "id": 6155,
@@ -47,7 +99,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 31,
-      "newBusiness30d": 1
+      "newBusiness30d": 10
     },
     {
       "id": 5245,
@@ -57,7 +109,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 33,
-      "newBusiness30d": 10055
+      "newBusiness30d": 11501
     },
     {
       "id": 6607,
@@ -67,7 +119,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 34,
-      "newBusiness30d": 6403
+      "newBusiness30d": 7216
     },
     {
       "id": 61,
@@ -89,7 +141,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 11,
-      "newBusiness30d": 2890
+      "newBusiness30d": 393
     },
     {
       "id": 6881,
@@ -98,8 +150,8 @@
       "status": "live",
       "admitted": true,
       "curated": true,
-      "activeStates": 4,
-      "newBusiness30d": 2669,
+      "activeStates": 1,
+      "newBusiness30d": 2338,
       "note": "Florida-only admitted program. Launched 2026-09-14."
     }
   ],
@@ -667,8 +719,8 @@
     ]
   },
   "staleness": {
-    "level": "warn",
-    "hours": 6.2,
-    "message": "Last successful check was 6.2h ago (threshold 6h)"
+    "level": "error",
+    "hours": 196.7,
+    "message": "Monitor has not completed a successful check in 196.7h (threshold 12h) — carrier data may be stale"
   }
 }
