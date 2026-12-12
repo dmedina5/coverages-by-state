@@ -1,65 +1,355 @@
 {
-  "detectedAt": "2026-12-11T16:26:31.370Z",
+  "detectedAt": "2026-12-12T08:21:14.137Z",
   "changes": [
     {
-      "type": "ACTIVE",
-      "state": "IL",
-      "carrier": "Accredited 2025 Admitted",
-      "oldValue": 1,
-      "newValue": 0,
-      "message": "IL - Accredited 2025 Admitted: active enabled → disabled"
+      "type": "LOTTERY",
+      "state": "AZ",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "AZ - Accredited Non-Admitted 1st: lottery 64% → 45%"
     },
     {
       "type": "LOTTERY",
-      "state": "IL",
-      "carrier": "Accredited 2025 Admitted",
-      "oldValue": 100,
-      "newValue": null,
+      "state": "AZ",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
       "zeroed": false,
       "restored": false,
-      "message": "IL - Accredited 2025 Admitted: lottery 100% → n/a (not enabled)"
-    },
-    {
-      "type": "NEW",
-      "state": "NM",
-      "carrier": "Accredited 2025 Admitted",
-      "message": "New entry: NM - Accredited 2025 Admitted"
-    },
-    {
-      "type": "ACTIVE",
-      "state": "NV",
-      "carrier": "Accredited 2025 Admitted",
-      "oldValue": 1,
-      "newValue": 0,
-      "message": "NV - Accredited 2025 Admitted: active enabled → disabled"
+      "message": "AZ - Ascot Non-Admitted: lottery 1% → 30%"
     },
     {
       "type": "LOTTERY",
-      "state": "NV",
-      "carrier": "Accredited 2025 Admitted",
-      "oldValue": 100,
-      "newValue": null,
+      "state": "AZ",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
       "zeroed": false,
       "restored": false,
-      "message": "NV - Accredited 2025 Admitted: lottery 100% → n/a (not enabled)"
-    },
-    {
-      "type": "ACTIVE",
-      "state": "WI",
-      "carrier": "Accredited 2025 Admitted",
-      "oldValue": 1,
-      "newValue": 0,
-      "message": "WI - Accredited 2025 Admitted: active enabled → disabled"
+      "message": "AZ - Accredited Non-Admitted New: lottery 35% → 25%"
     },
     {
       "type": "LOTTERY",
-      "state": "WI",
-      "carrier": "Accredited 2025 Admitted",
-      "oldValue": 100,
-      "newValue": null,
+      "state": "CA",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
       "zeroed": false,
       "restored": false,
-      "message": "WI - Accredited 2025 Admitted: lottery 100% → n/a (not enabled)"
+      "message": "CA - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CA",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "CA - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CA",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "CA - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CO",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "CO - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CO",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "CO - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CO",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "CO - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "GA",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 0,
+      "zeroed": true,
+      "restored": false,
+      "message": "GA - Accredited Non-Admitted 1st: lottery 64% → 0%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "GA",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "GA - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "GA",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 70,
+      "zeroed": false,
+      "restored": false,
+      "message": "GA - Accredited Non-Admitted New: lottery 35% → 70%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IA",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "IA - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IA",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "IA - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IA",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "IA - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IN",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "IN - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IN",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "IN - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IN",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "IN - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NE",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "NE - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NE",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "NE - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NE",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "NE - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NH",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "NH - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NH",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "NH - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NH",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "NH - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OH",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 65,
+      "newValue": 0,
+      "zeroed": true,
+      "restored": false,
+      "message": "OH - Accredited Non-Admitted 1st: lottery 65% → 0%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OH",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 100,
+      "zeroed": false,
+      "restored": false,
+      "message": "OH - Accredited Non-Admitted New: lottery 35% → 100%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OK",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "OK - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OK",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "OK - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OK",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "OK - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OR",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "OR - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OR",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "OR - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "OR",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "OR - Accredited Non-Admitted New: lottery 35% → 25%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "TX",
+      "carrier": "Accredited Non-Admitted 1st",
+      "oldValue": 64,
+      "newValue": 45,
+      "zeroed": false,
+      "restored": false,
+      "message": "TX - Accredited Non-Admitted 1st: lottery 64% → 45%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "TX",
+      "carrier": "Ascot Non-Admitted",
+      "oldValue": 1,
+      "newValue": 30,
+      "zeroed": false,
+      "restored": false,
+      "message": "TX - Ascot Non-Admitted: lottery 1% → 30%"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "TX",
+      "carrier": "Accredited Non-Admitted New",
+      "oldValue": 35,
+      "newValue": 25,
+      "zeroed": false,
+      "restored": false,
+      "message": "TX - Accredited Non-Admitted New: lottery 35% → 25%"
     }
   ],
   "registry": [
@@ -89,7 +379,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 7,
-      "newBusiness30d": 1250
+      "newBusiness30d": 1162
     },
     {
       "id": 6155,
@@ -109,7 +399,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 33,
-      "newBusiness30d": 11501
+      "newBusiness30d": 11512
     },
     {
       "id": 6607,
@@ -119,7 +409,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 34,
-      "newBusiness30d": 7216
+      "newBusiness30d": 7231
     },
     {
       "id": 61,
@@ -141,7 +431,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 11,
-      "newBusiness30d": 393
+      "newBusiness30d": 463
     },
     {
       "id": 6881,
@@ -151,7 +441,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 1,
-      "newBusiness30d": 2338,
+      "newBusiness30d": 2340,
       "note": "Florida-only admitted program. Launched 2026-09-14."
     }
   ],
@@ -640,6 +930,9 @@
     "FL": [
       "Everspan Admitted MunichRe"
     ],
+    "GA": [
+      "Accredited Non-Admitted 1st"
+    ],
     "IA": [
       "Everspan Non-Admitted MunichRe"
     ],
@@ -681,6 +974,9 @@
     "NH": [
       "Everspan Non-Admitted MunichRe"
     ],
+    "OH": [
+      "Accredited Non-Admitted 1st"
+    ],
     "OK": [
       "Everspan Non-Admitted MunichRe"
     ],
@@ -720,7 +1016,7 @@
   },
   "staleness": {
     "level": "error",
-    "hours": 196.7,
-    "message": "Monitor has not completed a successful check in 196.7h (threshold 12h) — carrier data may be stale"
+    "hours": 15.9,
+    "message": "Monitor has not completed a successful check in 15.9h (threshold 12h) — carrier data may be stale"
   }
 }

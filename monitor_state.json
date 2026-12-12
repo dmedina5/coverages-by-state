@@ -1,6 +1,6 @@
 {
-  "hash": "09547d8049282b5f05fb587f0881b20a",
-  "timestamp": "2026-12-11T16:26:31.368Z",
+  "hash": "3c41377e3a85f04c8e2bf19061061e0b",
+  "timestamp": "2026-12-12T08:21:14.136Z",
   "rowCount": 177,
   "registry": [
     {
@@ -29,7 +29,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 7,
-      "newBusiness30d": 1250
+      "newBusiness30d": 1162
     },
     {
       "id": 6155,
@@ -49,7 +49,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 33,
-      "newBusiness30d": 11501
+      "newBusiness30d": 11512
     },
     {
       "id": 6607,
@@ -59,7 +59,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 34,
-      "newBusiness30d": 7216
+      "newBusiness30d": 7231
     },
     {
       "id": 61,
@@ -81,7 +81,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 11,
-      "newBusiness30d": 393
+      "newBusiness30d": 463
     },
     {
       "id": 6881,
@@ -91,7 +91,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 1,
-      "newBusiness30d": 2338,
+      "newBusiness30d": 2340,
       "note": "Florida-only admitted program. Launched 2026-09-14."
     }
   ],
@@ -198,7 +198,7 @@
       "state_code": "AZ",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -206,7 +206,7 @@
       "state_code": "AZ",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -222,7 +222,7 @@
       "state_code": "AZ",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -230,7 +230,7 @@
       "state_code": "CA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -238,7 +238,7 @@
       "state_code": "CA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -254,7 +254,7 @@
       "state_code": "CA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -262,7 +262,7 @@
       "state_code": "CO",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -270,7 +270,7 @@
       "state_code": "CO",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -286,7 +286,7 @@
       "state_code": "CO",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -406,7 +406,7 @@
       "state_code": "GA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 0
     },
     {
       "company_id": 5696,
@@ -414,7 +414,7 @@
       "state_code": "GA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6607,
@@ -422,7 +422,7 @@
       "state_code": "GA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 70
     },
     {
       "company_id": 5245,
@@ -462,7 +462,7 @@
       "state_code": "IA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -470,7 +470,7 @@
       "state_code": "IA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -486,7 +486,7 @@
       "state_code": "IA",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -542,7 +542,7 @@
       "state_code": "IN",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -550,7 +550,7 @@
       "state_code": "IN",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -566,7 +566,7 @@
       "state_code": "IN",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -942,7 +942,7 @@
       "state_code": "NE",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -950,7 +950,7 @@
       "state_code": "NE",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -966,7 +966,7 @@
       "state_code": "NE",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -974,7 +974,7 @@
       "state_code": "NH",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -982,7 +982,7 @@
       "state_code": "NH",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -998,7 +998,7 @@
       "state_code": "NH",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -1094,7 +1094,7 @@
       "state_code": "OH",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 65
+      "lottery_al": 0
     },
     {
       "company_id": 6607,
@@ -1102,7 +1102,7 @@
       "state_code": "OH",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 100
     },
     {
       "company_id": 5245,
@@ -1110,7 +1110,7 @@
       "state_code": "OK",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -1118,7 +1118,7 @@
       "state_code": "OK",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -1134,7 +1134,7 @@
       "state_code": "OK",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -1142,7 +1142,7 @@
       "state_code": "OR",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -1150,7 +1150,7 @@
       "state_code": "OR",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -1166,7 +1166,7 @@
       "state_code": "OR",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
@@ -1294,7 +1294,7 @@
       "state_code": "TX",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 64
+      "lottery_al": 45
     },
     {
       "company_id": 5696,
@@ -1302,7 +1302,7 @@
       "state_code": "TX",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 1
+      "lottery_al": 30
     },
     {
       "company_id": 6155,
@@ -1318,7 +1318,7 @@
       "state_code": "TX",
       "active": 1,
       "dsg_allowed": 1,
-      "lottery_al": 35
+      "lottery_al": 25
     },
     {
       "company_id": 5245,
