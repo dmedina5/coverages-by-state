@@ -1,355 +1,696 @@
 {
-  "detectedAt": "2026-12-12T08:21:14.137Z",
+  "detectedAt": "2026-12-17T18:08:51.102Z",
   "changes": [
     {
-      "type": "LOTTERY",
-      "state": "AZ",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "AZ - Accredited Non-Admitted 1st: lottery 64% → 45%"
+      "type": "CARRIER",
+      "carrier": "Everspan Non-Admitted MunichRe",
+      "oldValue": "live",
+      "newValue": "retired",
+      "message": "Everspan Non-Admitted (MunichRe): live → retired"
     },
     {
-      "type": "LOTTERY",
-      "state": "AZ",
-      "carrier": "Ascot Non-Admitted",
+      "type": "ACTIVE",
+      "state": "AL",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "AZ - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "AZ",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "AZ - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "CA",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "CA - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "CA",
-      "carrier": "Ascot Non-Admitted",
-      "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "CA - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "CA",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "CA - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "CO",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "CO - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "CO",
-      "carrier": "Ascot Non-Admitted",
-      "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "CO - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "CO",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "CO - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "GA",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
       "newValue": 0,
-      "zeroed": true,
-      "restored": false,
-      "message": "GA - Accredited Non-Admitted 1st: lottery 64% → 0%"
+      "message": "AL - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
     },
     {
       "type": "LOTTERY",
-      "state": "GA",
-      "carrier": "Ascot Non-Admitted",
+      "state": "AL",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "AL - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "AR",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "GA - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "GA",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 70,
-      "zeroed": false,
-      "restored": false,
-      "message": "GA - Accredited Non-Admitted New: lottery 35% → 70%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "IA",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "IA - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "IA",
-      "carrier": "Ascot Non-Admitted",
-      "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "IA - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "IA",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "IA - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "IN",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "IN - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "IN",
-      "carrier": "Ascot Non-Admitted",
-      "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "IN - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "IN",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "IN - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "NE",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "NE - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "NE",
-      "carrier": "Ascot Non-Admitted",
-      "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "NE - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "NE",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "NE - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "NH",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "NH - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "NH",
-      "carrier": "Ascot Non-Admitted",
-      "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "NH - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "NH",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "NH - Accredited Non-Admitted New: lottery 35% → 25%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "OH",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 65,
       "newValue": 0,
-      "zeroed": true,
-      "restored": false,
-      "message": "OH - Accredited Non-Admitted 1st: lottery 65% → 0%"
+      "message": "AR - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
     },
     {
       "type": "LOTTERY",
-      "state": "OH",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 100,
+      "state": "AR",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
       "zeroed": false,
       "restored": false,
-      "message": "OH - Accredited Non-Admitted New: lottery 35% → 100%"
+      "message": "AR - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "AZ",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "AZ - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "AZ",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "AZ - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "CA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "CA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "CA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "CO",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "CO - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "CO",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "CO - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "DE",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "DE - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "DE",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "DE - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "FL",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "FL - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "FL",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "FL - Everspan Admitted MunichRe: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "IA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "IA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "IA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "ID",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "ID - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "ID",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "ID - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "IL",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "IL - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IL",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "IL - Everspan Admitted MunichRe: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "IN",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "IN - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "IN",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "IN - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "MD",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "MD - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "MD",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "MD - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "ME",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "ME - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "ME",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "ME - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "MI",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "MI - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "MI",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "MI - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "MN",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "MN - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "MN",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "MN - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "MO",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "MO - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "MO",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "MO - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "MS",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "MS - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "MS",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "MS - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "MT",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "MT - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "MT",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "MT - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "NC",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "NC - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NC",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "NC - Everspan Admitted MunichRe: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "ND",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "ND - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "ND",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "ND - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "NE",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "NE - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NE",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "NE - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "NH",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "NH - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NH",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "NH - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "NM",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "NM - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NM",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "NM - Everspan Admitted MunichRe: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "NV",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "NV - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "NV",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "NV - Everspan Admitted MunichRe: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "OK",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "OK - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
     },
     {
       "type": "LOTTERY",
       "state": "OK",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
       "zeroed": false,
       "restored": false,
-      "message": "OK - Accredited Non-Admitted 1st: lottery 64% → 45%"
+      "message": "OK - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
     },
     {
-      "type": "LOTTERY",
-      "state": "OK",
-      "carrier": "Ascot Non-Admitted",
+      "type": "ACTIVE",
+      "state": "OR",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "OK - Ascot Non-Admitted: lottery 1% → 30%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "OK",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
-      "zeroed": false,
-      "restored": false,
-      "message": "OK - Accredited Non-Admitted New: lottery 35% → 25%"
+      "newValue": 0,
+      "message": "OR - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
     },
     {
       "type": "LOTTERY",
       "state": "OR",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
       "zeroed": false,
       "restored": false,
-      "message": "OR - Accredited Non-Admitted 1st: lottery 64% → 45%"
+      "message": "OR - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
     },
     {
-      "type": "LOTTERY",
-      "state": "OR",
-      "carrier": "Ascot Non-Admitted",
+      "type": "ACTIVE",
+      "state": "PA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "oldValue": 1,
-      "newValue": 30,
-      "zeroed": false,
-      "restored": false,
-      "message": "OR - Ascot Non-Admitted: lottery 1% → 30%"
+      "newValue": 0,
+      "message": "PA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
     },
     {
       "type": "LOTTERY",
-      "state": "OR",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
+      "state": "PA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
       "zeroed": false,
       "restored": false,
-      "message": "OR - Accredited Non-Admitted New: lottery 35% → 25%"
+      "message": "PA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
     },
     {
-      "type": "LOTTERY",
-      "state": "TX",
-      "carrier": "Accredited Non-Admitted 1st",
-      "oldValue": 64,
-      "newValue": 45,
-      "zeroed": false,
-      "restored": false,
-      "message": "TX - Accredited Non-Admitted 1st: lottery 64% → 45%"
-    },
-    {
-      "type": "LOTTERY",
-      "state": "TX",
-      "carrier": "Ascot Non-Admitted",
+      "type": "ACTIVE",
+      "state": "RI",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "oldValue": 1,
-      "newValue": 30,
+      "newValue": 0,
+      "message": "RI - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "RI",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
       "zeroed": false,
       "restored": false,
-      "message": "TX - Ascot Non-Admitted: lottery 1% → 30%"
+      "message": "RI - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "SC",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "SC - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "SC",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "SC - Everspan Admitted MunichRe: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "SD",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "SD - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "SD",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "SD - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "TN",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "TN - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "TN",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "TN - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "TX",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "TX - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
     },
     {
       "type": "LOTTERY",
       "state": "TX",
-      "carrier": "Accredited Non-Admitted New",
-      "oldValue": 35,
-      "newValue": 25,
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
       "zeroed": false,
       "restored": false,
-      "message": "TX - Accredited Non-Admitted New: lottery 35% → 25%"
+      "message": "TX - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "UT",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "UT - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "UT",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "UT - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "VA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "VA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "VA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "VA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "VT",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "VT - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "VT",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "VT - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "WA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "WA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "WA",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "WA - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "WI",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "WI - Everspan Admitted MunichRe: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "WI",
+      "carrier": "Everspan Admitted MunichRe",
+      "oldValue": 100,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "WI - Everspan Admitted MunichRe: lottery 100% → n/a (not enabled)"
+    },
+    {
+      "type": "ACTIVE",
+      "state": "WV",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 1,
+      "newValue": 0,
+      "message": "WV - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: active enabled → disabled"
+    },
+    {
+      "type": "LOTTERY",
+      "state": "WV",
+      "carrier": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
+      "oldValue": 0,
+      "newValue": null,
+      "zeroed": false,
+      "restored": false,
+      "message": "WV - MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company: lottery 0% → n/a (not enabled)"
     }
   ],
   "registry": [
@@ -378,18 +719,19 @@
       "status": "live",
       "admitted": true,
       "curated": true,
-      "activeStates": 7,
-      "newBusiness30d": 1162
+      "activeStates": 0,
+      "newBusiness30d": 728
     },
     {
       "id": 6155,
       "key": "Everspan Non-Admitted MunichRe",
       "display": "Everspan Non-Admitted (MunichRe)",
-      "status": "live",
+      "status": "retired",
       "admitted": false,
       "curated": true,
-      "activeStates": 31,
-      "newBusiness30d": 10
+      "activeStates": 0,
+      "newBusiness30d": 0,
+      "defaultStatus": "turned off"
     },
     {
       "id": 5245,
@@ -399,7 +741,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 33,
-      "newBusiness30d": 11512
+      "newBusiness30d": 11054
     },
     {
       "id": 6607,
@@ -409,7 +751,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 34,
-      "newBusiness30d": 7231
+      "newBusiness30d": 7400
     },
     {
       "id": 61,
@@ -431,7 +773,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 11,
-      "newBusiness30d": 463
+      "newBusiness30d": 1106
     },
     {
       "id": 6881,
@@ -441,7 +783,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 1,
-      "newBusiness30d": 2340,
+      "newBusiness30d": 2307,
       "note": "Florida-only admitted program. Launched 2026-09-14."
     }
   ],
@@ -723,9 +1065,9 @@
       "Admitted AL UIIA": "N/A"
     },
     "IL": {
-      "Admitted AL": "Y",
-      "Admitted AL Hotshots": "Y",
-      "Admitted AL UIIA": "Y"
+      "Admitted AL": "N/A",
+      "Admitted AL Hotshots": "N/A",
+      "Admitted AL UIIA": "N/A"
     },
     "IN": {
       "Admitted AL": "N/A",
@@ -788,9 +1130,9 @@
       "Admitted AL UIIA": "N/A"
     },
     "NC": {
-      "Admitted AL": "Y",
-      "Admitted AL Hotshots": "Y",
-      "Admitted AL UIIA": "Y"
+      "Admitted AL": "N/A",
+      "Admitted AL Hotshots": "N/A",
+      "Admitted AL UIIA": "N/A"
     },
     "ND": {
       "Admitted AL": "N/A",
@@ -813,14 +1155,14 @@
       "Admitted AL UIIA": "N/A"
     },
     "NM": {
-      "Admitted AL": "Y",
-      "Admitted AL Hotshots": "Y",
-      "Admitted AL UIIA": "Y"
+      "Admitted AL": "N/A",
+      "Admitted AL Hotshots": "N/A",
+      "Admitted AL UIIA": "N/A"
     },
     "NV": {
-      "Admitted AL": "Y",
-      "Admitted AL Hotshots": "Y",
-      "Admitted AL UIIA": "Y"
+      "Admitted AL": "N/A",
+      "Admitted AL Hotshots": "N/A",
+      "Admitted AL UIIA": "N/A"
     },
     "NY": {
       "Admitted AL": "N/A",
@@ -853,9 +1195,9 @@
       "Admitted AL UIIA": "N/A"
     },
     "SC": {
-      "Admitted AL": "Y",
-      "Admitted AL Hotshots": "Y",
-      "Admitted AL UIIA": "Y"
+      "Admitted AL": "N/A",
+      "Admitted AL Hotshots": "N/A",
+      "Admitted AL UIIA": "N/A"
     },
     "SD": {
       "Admitted AL": "N/A",
@@ -893,9 +1235,9 @@
       "Admitted AL UIIA": "N/A"
     },
     "WI": {
-      "Admitted AL": "Y",
-      "Admitted AL Hotshots": "Y",
-      "Admitted AL UIIA": "Y"
+      "Admitted AL": "N/A",
+      "Admitted AL Hotshots": "N/A",
+      "Admitted AL UIIA": "N/A"
     },
     "WV": {
       "Admitted AL": "N/A",
@@ -909,114 +1251,22 @@
     }
   },
   "zeroLotteryCarriers": {
-    "AL": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "AR": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "AZ": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "CA": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "CO": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "DE": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "FL": [
-      "Everspan Admitted MunichRe"
-    ],
     "GA": [
       "Accredited Non-Admitted 1st"
     ],
-    "IA": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "ID": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "IN": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "MD": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "ME": [
-      "Everspan Non-Admitted MunichRe"
-    ],
     "MI": [
-      "Accredited Non-Admitted 1st",
-      "Everspan Non-Admitted MunichRe"
+      "Accredited Non-Admitted 1st"
     ],
     "MN": [
-      "Accredited Non-Admitted 1st",
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "MO": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "MS": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "MT": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "ND": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "NE": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "NH": [
-      "Everspan Non-Admitted MunichRe"
+      "Accredited Non-Admitted 1st"
     ],
     "OH": [
       "Accredited Non-Admitted 1st"
-    ],
-    "OK": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "OR": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "PA": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "RI": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "SD": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "TN": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "TX": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "UT": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "VA": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "VT": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "WA": [
-      "Everspan Non-Admitted MunichRe"
-    ],
-    "WV": [
-      "Everspan Non-Admitted MunichRe"
     ]
   },
   "staleness": {
     "level": "error",
-    "hours": 15.9,
-    "message": "Monitor has not completed a successful check in 15.9h (threshold 12h) — carrier data may be stale"
+    "hours": 34.7,
+    "message": "Monitor has not completed a successful check in 34.7h (threshold 12h) — carrier data may be stale"
   }
 }

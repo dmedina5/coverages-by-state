@@ -1,6 +1,6 @@
 {
-  "hash": "3c41377e3a85f04c8e2bf19061061e0b",
-  "timestamp": "2026-12-12T08:21:14.136Z",
+  "hash": "25de6a224e5e9d90900366b5bafe8759",
+  "timestamp": "2026-12-17T18:08:51.098Z",
   "rowCount": 177,
   "registry": [
     {
@@ -28,18 +28,19 @@
       "status": "live",
       "admitted": true,
       "curated": true,
-      "activeStates": 7,
-      "newBusiness30d": 1162
+      "activeStates": 0,
+      "newBusiness30d": 728
     },
     {
       "id": 6155,
       "key": "Everspan Non-Admitted MunichRe",
       "display": "Everspan Non-Admitted (MunichRe)",
-      "status": "live",
+      "status": "retired",
       "admitted": false,
       "curated": true,
-      "activeStates": 31,
-      "newBusiness30d": 10
+      "activeStates": 0,
+      "newBusiness30d": 0,
+      "defaultStatus": "turned off"
     },
     {
       "id": 5245,
@@ -49,7 +50,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 33,
-      "newBusiness30d": 11512
+      "newBusiness30d": 11054
     },
     {
       "id": 6607,
@@ -59,7 +60,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 34,
-      "newBusiness30d": 7231
+      "newBusiness30d": 7400
     },
     {
       "id": 61,
@@ -81,7 +82,7 @@
       "admitted": false,
       "curated": true,
       "activeStates": 11,
-      "newBusiness30d": 463
+      "newBusiness30d": 1106
     },
     {
       "id": 6881,
@@ -91,7 +92,7 @@
       "admitted": true,
       "curated": true,
       "activeStates": 1,
-      "newBusiness30d": 2340,
+      "newBusiness30d": 2307,
       "note": "Florida-only admitted program. Launched 2026-09-14."
     }
   ],
@@ -148,9 +149,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "AL",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -180,9 +181,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "AR",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -212,9 +213,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "AZ",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -244,9 +245,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "CA",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -276,9 +277,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "CO",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -372,9 +373,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "DE",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -388,9 +389,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "FL",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6881,
@@ -476,9 +477,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "IA",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -508,9 +509,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "ID",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -524,9 +525,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "IL",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 6881,
@@ -556,9 +557,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "IN",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -708,9 +709,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "MD",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -740,9 +741,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "ME",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -764,9 +765,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "MI",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -796,9 +797,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "MN",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -828,9 +829,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "MO",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -852,9 +853,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "MS",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -884,9 +885,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "MT",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -900,9 +901,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "NC",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 5245,
@@ -924,9 +925,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "ND",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -956,9 +957,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "NE",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -988,9 +989,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "NH",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1028,9 +1029,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "NM",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 6881,
@@ -1044,9 +1045,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "NV",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 6881,
@@ -1124,9 +1125,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "OK",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1156,9 +1157,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "OR",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1180,9 +1181,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "PA",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1212,9 +1213,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "RI",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1228,9 +1229,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "SC",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 5245,
@@ -1252,9 +1253,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "SD",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1276,9 +1277,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "TN",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1308,9 +1309,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "TX",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1340,9 +1341,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "UT",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1372,9 +1373,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "VA",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1404,9 +1405,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "VT",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1420,9 +1421,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "WA",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
@@ -1436,9 +1437,9 @@
       "company_id": 6156,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Insurance Company - Issuing Insurance Company",
       "state_code": "WI",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 100
+      "lottery_al": null
     },
     {
       "company_id": 6881,
@@ -1468,9 +1469,9 @@
       "company_id": 6155,
       "company_name": "MUNICH RE - 100% Reinsurance Provider | A.M. Best A+ (Superior) • Everspan Indemnity Insurance Company - Issuing Insurance Company",
       "state_code": "WV",
-      "active": 1,
+      "active": 0,
       "dsg_allowed": 0,
-      "lottery_al": 0
+      "lottery_al": null
     },
     {
       "company_id": 6607,
